@@ -1,0 +1,5 @@
+content = open('DecentralizedApp/views.py').read()
+content = content.replace('import ipfsApi', 'import ipfshttpclient')
+content = content.replace("api = ipfsApi.Client(host='http://127.0.0.1', port=5001)", "api = ipfshttpclient.connect('/ip4/127.0.0.1/tcp/5001')")
+open('DecentralizedApp/views.py', 'w').write(content)
+print('Done!')

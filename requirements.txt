@@ -1,0 +1,5 @@
+Django>=4.2,<5.0
+web3>=6.0.0
+ipfsapi==0.4.2
+pyaes==1.6.1
+pbkdf2==1.3

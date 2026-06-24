@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Dashboard</h2>
+{% if data %}
+  <p>{{ data|safe }}</p>
+{% endif %}
+<a href="/Upload/"><button>Upload File</button></a>
+<a href="/Download/"><button>My Files</button></a>
+<a href="/ViewBlocks/"><button>View Blocks</button></a>
+{% endblock %}
